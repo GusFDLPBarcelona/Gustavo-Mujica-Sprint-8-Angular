@@ -22,7 +22,7 @@ gapi.client.calendar.events.list({
 
 function initGapiClient() {
   gapi.client.init({
-    apiKey: 'AIzaSyA6u0yN3fc5pTvJp_bTWBwsVNsr6XJegaw', 
+    apiKey: 'TU_CLAVE_DE_API', 
     clientId: '842510604963-pc10r1b204dbnqu2g87qd0niu03gg704.apps.googleusercontent.com',
     discoveryDocs: ['https://www.googleapis.com/discovery/v1/apis/calendar/v3/rest'],
     scope: 'https://www.googleapis.com/auth/calendar'
